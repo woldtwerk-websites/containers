@@ -8,7 +8,7 @@
 # adapter is written against that protocol. Weights are pulled from
 # the Hugging Face Hub on first start into the `laya-models` volume, so the model
 # never leaves the machine afterwards.
-FROM python:3.12-slim
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 # CPU-only PyTorch wheel, pinned: the CUDA build is an order of magnitude larger and
 # this container has no GPU. `torch==2.14.1` is inside laya 0.4.11's `torch>=2.0.0`
